@@ -1,18 +1,16 @@
 # 💫 Hi 👋, I'm Shubham Sahu
-**A passionate Cloud Engineer || DevOps Engineer || Kafka Admin from India**
+**A passionate Full Stack Web Developer || Mobile App Developer || Agentic AI Expert**
 
 Email Me 👉 ✉️ **shubhamramsahu8120@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
 - 🔭 **I’m currently working on:** Karo Simple & Careertronics
 - 🌱 **I’m currently learning:** Mobile App Development & Agentic Ai
-- 👯 **I’m looking to collaborate on:** Enter your project name and info
-- 🤔 **I’m looking for help with:** Your project here
 - 💬 **Ask me about:** Collaboration, Tech Support
-- 📫 **How to reach me:** Enter your email here
+- 📫 **How to reach me:** shubhamramsahu8120@gmail.com
 - 😄 **Pronouns:** Shubham Sir
 - ⚡ **Fun fact:** I Love Tech and Tech Love Me
 
-## 🔗 I am a Full Stack Developer. 😊😊
+
 
 
 [![](https://visitcount.itsvg.in/api?id=alamimran613&icon=1&color=4)](https://visitcount.itsvg.in)
@@ -32,12 +30,6 @@ Email Me 👉 ✉️ **shubhamramsahu8120@gmail.com** For Collaboration/Project 
 </div>
 
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ImranKhanYouTuber) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/alamimran613) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/ikyoutuber) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@technosnag) 
-
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=alamimran613&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 ## 🌐 Socials:
