@@ -2,7 +2,7 @@
 
 # Shubham Sahu
 
-### Founder @ Karo Simple · Full Stack Developer · Built for Bharat
+### Building @ Karo Simple · Full Stack Developer · Digital Marketer
 
 *From Marketing Funnels to Tech Stacks — I Chose to Build*
 
